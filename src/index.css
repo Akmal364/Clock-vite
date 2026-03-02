@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient( 135deg, #0f2027, #203a43, #2c5364);
+}
+
+.wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock-card {
+    padding: 40px 60px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), inset 0 0 20px rgba(255, 255, 255, 0.05);
+    text-align: center;
+    color: white;
+}
+
+.date {
+    font-size: 20px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    font-weight: 600;
+    gap: 10px;
+}
+
+.dots {
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .clock-card {
+        padding: 35px 45px;
+        border-radius: 18px;
+    }
+    .date {
+        font-size: 18px;
+        letter-spacing: 1.5px;
+    }
+    .time {
+        font-size: 52px;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wrapper {
+        padding: 15px;
+    }
+    .clock-card {
+        width: 100%;
+        padding: 25px 20px;
+        border-radius: 16px;
+    }
+    .date {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    .time {
+        font-size: 36px;
+        gap: 6px;
+    }
+}
+
+@media (max-width: 360px) {
+    .time {
+        font-size: 30px;
+    }
+    .date {
+        font-size: 14px;
+    }
+}
